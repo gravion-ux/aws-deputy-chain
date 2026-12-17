@@ -1,5 +1,7 @@
 # aws-deputy-chain
 
+**AWS confused-deputy and cross-account trust analysis — find transitive AssumeRole trust-laundering paths to admin before an attacker does.**
+
 **Transitive confused-deputy & trust-laundering analyzer for AWS IAM.**
 Offline, pure-Python (stdlib only), no AWS credentials, no network calls.
 
@@ -136,6 +138,14 @@ Built for authorized review of your own accounts / exported snapshots.
 It performs no AWS API calls and contains no exploitation code — it
 reasons about policy documents you supply and tells you which single
 fix breaks the most attack paths.
+
+## Who is this for
+
+Cloud security engineers auditing multi-account AWS trust, and pentesters mapping how a guarded vendor role can launder trust into admin access.
+
+**Keywords:** AWS confused deputy, cross-account IAM trust, AssumeRole chains, ExternalId, IAM privilege escalation, AWS security audit, cloud security, trust laundering.
+
+Built by Priyanshu Kumar Thakur — https://gravion-ux.github.io/portfolio/
 
 ## License
 
